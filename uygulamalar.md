@@ -5,7 +5,7 @@ subtitle: Mobil uygulamalar, web projeleri ve gizlilik politikaları
 permalink: /uygulamalar/
 ---
 
-<!-- last-updated: 2026-10-04 TRT -->
+<!-- last-updated: 2026-11-05 TRT -->
 
 <style>
 .app-list {
@@ -73,6 +73,23 @@ permalink: /uygulamalar/
 Bu sayfada geliştirdiğim mobil uygulamaları, web projelerini, destek bağlantılarını ve uygulamalara ait gizlilik politikalarını inceleyebilirsiniz.
 
 <div class="app-list">
+
+  <div class="app-card" id="aziz-kunye">
+    <div class="app-icon">🇹🇷</div>
+    <h2>Aziz Künye</h2>
+    <p>
+      Şehitlerimizin aziz hatırası için kamuya açık künye araması,
+      kaynağa bağlı fotoğraf ve biyografi, Anıt Köşesi,
+      kişisel hatırlatıcılar ve şehit/gazi ailelerine destek bağlantıları
+      sunan bağımsız, ücretsiz ve reklamsız iOS uygulamasıdır.
+    </p>
+    <div class="app-links">
+      <a class="app-button detail-button" href="{{ '/aziz-kunye/' | relative_url }}">Uygulama Sayfası</a>
+      <a class="app-button privacy-button" href="{{ '/aziz-kunye-gizlilik/' | relative_url }}">Gizlilik Politikası</a>
+      <a class="app-button contact-button" href="{{ '/ulasbana/' | relative_url }}">Destek</a>
+    </div>
+  </div>
+
 
   <div class="app-card" id="temporal4d">
     <div class="app-icon">🌀</div>
