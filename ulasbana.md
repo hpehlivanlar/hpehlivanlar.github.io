@@ -330,12 +330,17 @@ permalink: /ulasbana/
   <section class="contact-help">
     <h2>Mobil uygulama desteği</h2>
     <p>
-      Kuran Ayet Widget, Eser Prompter veya Kırmızı Balık uygulamalarından biriyle ilgili
+      Carnenzy ve diğer mobil uygulamalarla ilgili
       destek talebinde bulunurken mesajınıza uygulama adını, cihaz modelini, iOS sürümünü
       ve yaşadığınız sorunun kısa açıklamasını eklemeniz çözüm sürecini kolaylaştırır.
     </p>
 
     <div class="contact-help-links">
+      <a class="contact-secondary-button" href="{{ '/carnenzy-destek/' | relative_url }}">
+        <i class="fa fa-car" aria-hidden="true"></i>
+        Carnenzy Destek
+      </a>
+
       <a class="contact-secondary-button" href="{{ '/uygulamalar/' | relative_url }}">
         <i class="fa fa-mobile" aria-hidden="true"></i>
         Uygulamaları Görüntüle
