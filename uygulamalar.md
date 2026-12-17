@@ -5,7 +5,7 @@ subtitle: Mobil uygulamalar, web projeleri ve gizlilik politikaları
 permalink: /uygulamalar/
 ---
 
-<!-- last-updated: 2026-11-05 TRT -->
+<!-- last-updated: 2026-12-18 TRT -->
 
 <style>
 .app-list {
@@ -73,6 +73,22 @@ permalink: /uygulamalar/
 Bu sayfada geliştirdiğim mobil uygulamaları, web projelerini, destek bağlantılarını ve uygulamalara ait gizlilik politikalarını inceleyebilirsiniz.
 
 <div class="app-list">
+
+  <div class="app-card" id="carnenzy">
+    <div class="app-icon">🚙</div>
+    <h2>Carnenzy</h2>
+    <p>
+      IPTV, kullanıcıya ait medya kaynakları, canlı TV, film ve dizi kategorileri;
+      iPhone'da haritalar, web tarayıcısı ve sesli asistan sunan,
+      uyumlu araçlarda güvenli park koşullarıyla sınırlı CarPlay video desteğine sahip iOS uygulamasıdır.
+    </p>
+    <div class="app-links">
+      <a class="app-button detail-button" href="{{ '/carnenzy/' | relative_url }}">Uygulama Sayfası</a>
+      <a class="app-button privacy-button" href="{{ '/carnenzy-gizlilik/' | relative_url }}">Gizlilik Politikası</a>
+      <a class="app-button contact-button" href="{{ '/carnenzy-destek/' | relative_url }}">Destek</a>
+      <a class="app-button contact-button" href="{{ '/ulasbana/' | relative_url }}">Ulaş Bana</a>
+    </div>
+  </div>
 
   <div class="app-card" id="aziz-kunye">
     <div class="app-icon">🇹🇷</div>
